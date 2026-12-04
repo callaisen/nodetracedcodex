@@ -32,16 +32,33 @@ void sum_odds() {
     (void)acc;
 }
 
+void reverse_text() {
+    std::string text = "signal";
+    std::string rev;
+    for (std::size_t i = text.size(); i > 0; --i) rev += text[i - 1];
+    (void)rev;
+}
+
+void count_down() {
+    int acc = 0;
+    for (int i = 8; i > 0; --i) acc += i;
+    (void)acc;
+}
+
 extern "C" int misty_compass();
-extern "C" void ivory_delta();
-extern "C" void vivid_vale();
+extern "C" void misty_spruce();
+extern "C" void cedar_thicket();
+extern "C" void cedar_haven();
 
 int main() {
     integer_sqrt();
     bit_flip();
     digit_product();
     sum_odds();
-    ivory_delta();
-    vivid_vale();
+    reverse_text();
+    count_down();
+    misty_spruce();
+    cedar_thicket();
+    cedar_haven();
     return misty_compass();
 }
